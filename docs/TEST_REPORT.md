@@ -14,3 +14,9 @@ Observed December 6, 2026. Local production build on Node 24.22.0, npm 11.19.1 a
 | Isolation | Chrome runs used temporary profiles. The backup round-tripped identically. The integrated browser check reported no application exceptions, browser console errors or same-origin HTTP errors. |
 
 Independent reviewers covered opportunity selection, import fidelity, revision logic, operator workflow, UI accessibility and output reconciliation. Automated browser checks model one coordinator working with fictional data. Peer testing, live print-shop trials, physical packing accuracy, paid demand and commercial retention remain unverified. The app does not generate press-imposition files. Printed PDFs were checked for pagination, not run on a production press.
+
+## Public deployment
+
+GitHub Actions completed the clean install, lint, tests, strict build, Chrome integration suite and Pages deployment for application commit `11fb36a`. The published HTML and both sample sheets were reachable under the repository subpath. The full integration suite ran again against the public URL and passed all workflow assertions and seven serious/critical accessibility checks. [Deployment run](https://github.com/blucat1/collatebench/actions/runs/47746931455) · [Public app](https://blucat1.github.io/collatebench/)
+
+WebKit 27.2 with an emulated iPhone viewport also opened the public site, confirmed a corrected kit, retained that state after reload, issued R03 and opened four correction sheets in a new tab without a browser exception. This was browser emulation on macOS. No physical iPhone or print-shop equipment was used.

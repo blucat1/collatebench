@@ -36,3 +36,5 @@ npm run dev
 `npm run lint`, `npm test` and `npm run build` verify the source. The build includes strict typechecking. Serve the build with `npm run preview`, then run `node scripts/browser-check.mjs`. Set `CHECK_URL` for another deployment and `CHROME_PATH` if Chrome is installed in a nonstandard location. The browser test uses isolated profiles and fictional data. GitHub Actions runs the checks on push and deploys successful main-branch builds.
 
 The decision record covers competing opportunities, incumbent workflows, buyer economics and conditions for ending the commercial experiment. [Market research](docs/RESEARCH.md) · [Observed verification](docs/TEST_REPORT.md)
+
+Bundled libraries and font licenses are included with the distribution. [Third-party notices](public/third-party-notices.txt)
