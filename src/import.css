@@ -1,0 +1,183 @@
+.import-dialog {
+  width: min(640px, calc(100% - 28px));
+  max-width: none;
+  max-height: min(85dvh, 840px);
+  background: var(--surface, #fff);
+  color: var(--ink, #182123);
+  padding: 0;
+  border: 1px solid var(--line, #cdd1c7);
+  border-radius: 16px;
+  margin: auto;
+  box-shadow: 0 20px 85px #0c211e38;
+  overflow: auto;
+}
+.import-dialog::backdrop {
+  background: #111f21a3;
+}
+.import-content {
+  padding: clamp(20px, 4vw, 32px);
+  display: grid;
+  gap: 19px;
+}
+.import-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.import-head h2 {
+  margin: 0;
+  font-size: clamp(24px, 4vw, 32px);
+  line-height: 1.16;
+  letter-spacing: -0.04em;
+}
+.import-head p,
+.import-note {
+  color: var(--muted, #5c6661);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 6px 0 0;
+}
+.import-close {
+  color: inherit;
+  border: 1px solid var(--line, #cdd1c7);
+  background: transparent;
+  border-radius: 50%;
+  min-width: 34px;
+  height: 34px;
+  font: inherit;
+  font-size: 22px;
+  cursor: pointer;
+}
+.import-field {
+  display: grid;
+  gap: 7px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.import-field input,
+.import-field textarea,
+.import-dialog select {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ink, #182123);
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #cdd1c7);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+.import-field textarea {
+  resize: vertical;
+  font-family: monospace;
+}
+.import-drop {
+  border: 1px dashed #899995;
+  background: var(--paper, #f6f7f2);
+  border-radius: 10px;
+  min-height: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 17px;
+  text-align: center;
+}
+.import-drop.is-over {
+  outline: 2px solid var(--accent, #007a68);
+}
+.import-drop > span,
+.import-metadata > div > span {
+  color: var(--muted, #5c6661);
+  font-size: 12px;
+}
+.import-alternative,
+.import-actions,
+.import-metadata {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.import-link,
+.import-alternative a {
+  border: none;
+  padding: 0;
+  color: var(--ink, #182123);
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.import-paste,
+.import-metadata > div {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.import-paste .import-field {
+  width: 100%;
+}
+.import-actions {
+  padding-top: 15px;
+  border-top: 1px solid var(--line, #cdd1c7);
+}
+.import-metadata strong {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.import-mapping {
+  overflow: auto;
+  max-height: 35dvh;
+  border: 1px solid var(--line, #cdd1c7);
+  border-radius: 7px;
+}
+.import-mapping table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+.import-mapping th,
+.import-mapping td {
+  padding: 8px 10px;
+  line-height: 1.35;
+  border-bottom: 1px solid var(--line, #cdd1c7);
+  overflow-wrap: anywhere;
+}
+.import-mapping thead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--paper, #f6f7f2);
+}
+.import-mapping tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.import-mapping select {
+  min-width: 120px;
+}
+.import-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #fff0ed;
+  color: #8d2d20;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+@media (max-width: 420px) {
+  .import-mapping :is(td, th):nth-child(2) {
+    display: none;
+  }
+  .import-mapping th,
+  .import-mapping td {
+    padding: 7px;
+  }
+}

@@ -1,0 +1,138 @@
+.export-body {
+  padding: 0.2rem 0 0;
+  color: var(--ink, #292d27);
+  font-size: 0.9rem;
+}
+.export-selection {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.9rem 0;
+}
+.export-selection label,
+.export-section h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0;
+}
+.export-selection select {
+  border: 1px solid var(--line, #d9d6ca);
+  border-radius: 5px;
+  background: var(--surface, #fff);
+  color: inherit;
+  padding: 0.56rem;
+  max-width: 100%;
+  min-width: 0;
+}
+.export-selection small,
+.export-body span,
+.export-section > p {
+  color: var(--muted, #5d625b);
+  font-size: 0.8rem;
+}
+.export-bundle,
+.export-backup,
+.export-doc {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.export-bundle {
+  padding: 0.9rem;
+  border: 1px solid var(--line, #d6d4c8);
+  border-radius: 6px;
+  background: var(--paper, #f5f3eb);
+  justify-content: space-between;
+}
+.export-bundle strong,
+.export-backup strong,
+.export-doc strong,
+.export-bundle span,
+.export-backup span,
+.export-doc span {
+  display: block;
+}
+.export-bundle span,
+.export-backup span,
+.export-doc span {
+  margin-top: 0.15rem;
+}
+.export-bundle button,
+.export-backup button,
+.export-doc button {
+  flex-shrink: 0;
+}
+.export-section {
+  margin: 1.25rem 0;
+}
+.export-section > p {
+  margin: 0.25rem 0 0.55rem;
+}
+.export-doc {
+  border-top: 1px solid var(--line, #d9d6ca);
+  padding: 0.7rem 0;
+}
+.export-doc > div {
+  flex-grow: 1;
+}
+.export-doc > svg {
+  flex-shrink: 0;
+  color: var(--muted, #5d625b);
+}
+.export-open,
+.export-save,
+.export-backup button,
+.export-csv button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: 32px;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--line, #d9d6ca);
+  border-radius: 4px;
+  background: var(--surface, #fff);
+  font: inherit;
+  font-size: 0.8rem;
+  color: inherit;
+  cursor: pointer;
+}
+.export-open:hover,
+.export-save:hover,
+.export-backup button:hover,
+.export-csv button:hover {
+  border-color: var(--ink, #292d27);
+}
+.export-csv {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+.export-backup {
+  padding: 1rem 0 0;
+  justify-content: space-between;
+  border-top: 1px solid var(--line, #d9d6ca);
+}
+.export-error {
+  color: #922f10;
+  overflow-wrap: anywhere;
+}
+.export-body button:focus-visible,
+.export-body select:focus-visible {
+  outline: 2px solid var(--accent, #914524);
+  outline-offset: 2px;
+}
+@media (max-width: 480px) {
+  .export-body {
+    padding: 0;
+  }
+  .export-doc {
+    gap: 0.35rem;
+  }
+  .export-doc > svg {
+    display: none;
+  }
+  .export-bundle {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
